@@ -1,6 +1,24 @@
 # LLM Eval AI Eng — Shinu AI Labs
 
 **Shinu AI Labs** LLM Eval Series: a three-subsystem playground for evaluating LLM-powered apps end-to-end with [DeepEval](https://github.com/confident-ai/deepeval).
+**LLM Evaluation & Trustworthy AI Engineering Series**
+| Part | Topic                                |
+| ---- | ------------------------------------ |
+| 1    | Building a RAG Assistant             |
+| 2    | Inside the RAG Pipeline              |
+| 3    | Why LLM Evaluation Matters           |
+| 4    | DeepEval Introduction                |
+| 5    | Faithfulness                         |
+| 6    | Hallucinations                       |
+| 7    | Context Precision                    |
+| 8    | Context Recall                       |
+| 9    | Bias & Toxicity                      |
+| 10   | PII Leakage                          |
+| 11   | Helpfulness                          |
+| 12   | G-Eval                               |
+| 13   | Building an Evaluation Dashboard     |
+| 14   | Lessons Learned                      |
+| 15   | The Future of AI Quality Engineering |
 
 ```
 Subsystem A (Chatbot)  →  Subsystem B (RAG Explorer)  →  Subsystem C (DeepEval Framework)
@@ -52,7 +70,12 @@ python run_all.py
 ```
 
 Each subsystem has its own README with full setup details — see the links in the table above.
+## Medium Articles 
+https://medium.com/@shinulearning/ai-quality-engineering-series-part-1-1216405bc3f3
 
+https://medium.com/@shinulearning/ai-quality-engineering-series-part-2-18a11bc14efe
+
+https://medium.com/@shinulearning/ai-quality-engineering-series-part-3-43581e648766
 ## Other folders
 
 - [04_Images/](04_Images/) — screenshots and diagrams used across the series.
