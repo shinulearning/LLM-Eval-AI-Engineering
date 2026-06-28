@@ -1,6 +1,8 @@
 # LLM Eval AI Eng — Shinu AI Labs
 
-**Shinu AI Labs** LLM Eval Series: a three-subsystem playground for evaluating LLM-powered apps end-to-end with [DeepEval](https://github.com/confident-ai/deepeval).
+**Shinu AI Labs** 
+LLM Eval Series: a three-subsystem playground for evaluating LLM-powered apps end-to-end with [DeepEval](https://github.com/confident-ai/deepeval).
+
 **LLM Evaluation & Trustworthy AI Engineering Series**
 | Part | Topic                                |
 | ---- | ------------------------------------ |
